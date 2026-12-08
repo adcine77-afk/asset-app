@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:51:39+09:00",
+  "updated": "2026-12-09T04:00:54+09:00",
   "note": "본 데이터는 자동 수집된 참고용 데이터입니다. 지연되거나 부정확할 수 있습니다.",
   "sources": {
     "korea": "네이버 금융 모바일 API (m.stock.naver.com)",
@@ -13,7 +13,7 @@
       "source": "네이버금융"
     },
     "SK하이닉스": {
-      "price": 1260000.0,
+      "price": 1261000.0,
       "currency": "KRW",
       "code": "000660",
       "source": "네이버금융"
@@ -73,12 +73,12 @@
       "source": "네이버금융"
     },
     "NVDA": {
-      "price": 130.87,
+      "price": 130.94,
       "currency": "USD",
       "source": "Yahoo Finance"
     },
     "PLTR": {
-      "price": 177.56,
+      "price": 183.205,
       "currency": "USD",
       "source": "Yahoo Finance"
     },
