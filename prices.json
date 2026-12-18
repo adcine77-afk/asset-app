@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:09:58+09:00",
+  "updated": "2026-12-18T22:19:23+09:00",
   "note": "본 데이터는 자동 수집된 참고용 데이터입니다. 지연되거나 부정확할 수 있습니다.",
   "sources": {
     "korea": "네이버 금융 모바일 API (m.stock.naver.com)",
@@ -13,61 +13,61 @@
       "source": "네이버금융"
     },
     "SK하이닉스": {
-      "price": 1219000.0,
+      "price": 1224000.0,
       "currency": "KRW",
       "code": "000660",
       "source": "네이버금융"
     },
     "두산에너빌리티": {
-      "price": 51300.0,
+      "price": 51200.0,
       "currency": "KRW",
       "code": "034020",
       "source": "네이버금융"
     },
     "TIGER 미국나스닥100": {
-      "price": 161350.0,
+      "price": 160750.0,
       "currency": "KRW",
       "code": "133690",
       "source": "네이버금융"
     },
     "TIGER 나스닥100": {
-      "price": 161350.0,
+      "price": 160750.0,
       "currency": "KRW",
       "code": "133690",
       "source": "네이버금융"
     },
     "KODEX 미국S&P500": {
-      "price": 21655.0,
+      "price": 21575.0,
       "currency": "KRW",
       "code": "379800",
       "source": "네이버금융"
     },
     "KODEX 미국10년국채액티브(H)": {
-      "price": 7195.0,
+      "price": 7205.0,
       "currency": "KRW",
       "code": "304660",
       "source": "네이버금융"
     },
     "ACE 반도체TOP4Plus": {
-      "price": 25655.0,
+      "price": 25615.0,
       "currency": "KRW",
       "code": "396500",
       "source": "네이버금융"
     },
     "KODEX SMR": {
-      "price": 22197.0,
+      "price": 22150.0,
       "currency": "KRW",
       "code": "411060",
       "source": "네이버금융"
     },
     "KODEX200": {
-      "price": 80245.0,
+      "price": 80075.0,
       "currency": "KRW",
       "code": "069500",
       "source": "네이버금융"
     },
     "RISE 코리아밸류업": {
-      "price": 19190.0,
+      "price": 19150.0,
       "currency": "KRW",
       "code": "466920",
       "source": "네이버금융"
